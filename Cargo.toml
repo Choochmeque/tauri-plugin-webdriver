@@ -8,12 +8,12 @@ repository = "https://github.com/Choochmeque/tauri-plugin-webdriver"
 keywords = ["tauri", "webdriver", "selenium", "testing", "automation"]
 categories = ["development-tools::testing", "gui"]
 edition = "2021"
-rust-version = "1.90"
+rust-version = "1.92"
 exclude = ["/examples"]
 links = "tauri-plugin-webdriver"
 
 [dependencies]
-tauri = { version = "2.12.1" }
+tauri = { version = "2.13.0" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
@@ -38,11 +38,11 @@ windows = { version = "0.62", features = ["Win32_System_Com", "Win32_System_Com_
 windows-core = "0.62"
 
 [target.'cfg(target_os = "linux")'.dependencies]
-webkit2gtk = "2.0"
-javascriptcore-rs = "1.1"
+webkit2gtk = "3"
+javascriptcore-rs = "2"
 glib = "0.22"
-gtk = "0.18"
-cairo-rs = { version = "0.18", features = ["png"] }
+gtk = "0.19"
+cairo-rs = { version = "0.22", features = ["png"] }
 
 [build-dependencies]
 tauri-plugin = { version = "2.5.3", features = ["build"] }
