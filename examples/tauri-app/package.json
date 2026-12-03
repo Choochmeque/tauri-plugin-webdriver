@@ -23,7 +23,7 @@
     "@wdio/globals": "^10.2.0",
     "@wdio/local-runner": "^10.2.0",
     "@wdio/mocha-framework": "^10.2.0",
-    "@wdio/spec-reporter": "^9.32.0",
+    "@wdio/spec-reporter": "^10.2.0",
     "svelte": "^5.57.3",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2",
