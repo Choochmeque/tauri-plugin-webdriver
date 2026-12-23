@@ -26,7 +26,7 @@
     "@wdio/spec-reporter": "^10.2.0",
     "svelte": "^5.61.1",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^7.3.6",
     "webdriverio": "^10.2.0"
   },
